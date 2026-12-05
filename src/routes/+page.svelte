@@ -1,5 +1,6 @@
 <script lang="ts">
 	import { SOCIAL_LINKS } from '$lib';
+	import PlaneBanner from '$lib/components/PlaneBanner.svelte';
 	import type { PageData } from './$types';
 
 	let { data }: { data: PageData } = $props();
@@ -73,6 +74,13 @@
 		sameAs: [links.github, links.linkedin]
 	})}</script>`}
 </svelte:head>
+
+<PlaneBanner
+	variant="letters"
+	message="New post: compliant crawling ·"
+	linkText="read it"
+	href="/blog/compliant-crawling"
+/>
 
 <div class="home site-container">
 	<header id="about" class="intro">
